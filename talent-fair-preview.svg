@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="tfBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#171923"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#tfBg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <line x1="0" y1="112" x2="800" y2="112"/>
+    <line x1="0" y1="225" x2="800" y2="225"/>
+    <line x1="0" y1="338" x2="800" y2="338"/>
+    <line x1="200" y1="0" x2="200" y2="450"/>
+    <line x1="400" y1="0" x2="400" y2="450"/>
+    <line x1="600" y1="0" x2="600" y2="450"/>
+  </g>
+  <!-- Left Card: QR Pass -->
+  <rect x="78" y="75" width="250" height="300" rx="18" fill="#161b26" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="108" y="114" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">PARTICIPANT QR PASS</text>
+  <!-- Stylized QR Code -->
+  <rect x="118" y="136" width="170" height="170" rx="12" fill="#ffffff"/>
+  <g fill="#0f172a">
+    <rect x="134" y="152" width="42" height="42" rx="4"/>
+    <rect x="142" y="160" width="26" height="26" rx="2" fill="#ffffff"/>
+    <rect x="148" y="166" width="14" height="14"/>
+    <rect x="230" y="152" width="42" height="42" rx="4"/>
+    <rect x="238" y="160" width="26" height="26" rx="2" fill="#ffffff"/>
+    <rect x="244" y="166" width="14" height="14"/>
+    <rect x="134" y="248" width="42" height="42" rx="4"/>
+    <rect x="142" y="256" width="26" height="26" rx="2" fill="#ffffff"/>
+    <rect x="148" y="262" width="14" height="14"/>
+    <rect x="190" y="156" width="12" height="12"/>
+    <rect x="206" y="172" width="12" height="12"/>
+    <rect x="190" y="190" width="28" height="12"/>
+    <rect x="136" y="208" width="22" height="12"/>
+    <rect x="168" y="208" width="18" height="28"/>
+    <rect x="198" y="216" width="24" height="14"/>
+    <rect x="234" y="208" width="36" height="14"/>
+    <rect x="190" y="248" width="16" height="16"/>
+    <rect x="214" y="248" width="26" height="12"/>
+    <rect x="250" y="236" width="20" height="24"/>
+    <rect x="190" y="274" width="34" height="14"/>
+    <rect x="236" y="272" width="34" height="18"/>
+  </g>
+  <!-- Scan laser -->
+  <line x1="112" y1="221" x2="294" y2="221" stroke="#ef233c" stroke-width="3"/>
+  <text x="203" y="344" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Unique Token Validated</text>
+
+  <!-- Flow Arrow -->
+  <path d="M346 225 H416" stroke="#38bdf8" stroke-width="2.5"/>
+  <polygon points="416,218 430,225 416,232" fill="#38bdf8"/>
+
+  <!-- Right Panel: Check-In Console -->
+  <rect x="444" y="75" width="280" height="300" rx="18" fill="#161b26" stroke="#ef233c" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="472" y="114" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">REAL-TIME CHECK-IN</text>
+  <rect x="472" y="138" width="224" height="58" rx="10" fill="#1f2737"/>
+  <circle cx="500" cy="167" r="12" fill="#22c55e" fill-opacity="0.2" stroke="#22c55e" stroke-width="2"/>
+  <path d="M494 167 L499 172 L507 162" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="524" y="163" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Participant Verified</text>
+  <text x="524" y="182" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12">Instant QR Scan Match</text>
+
+  <rect x="472" y="212" width="224" height="58" rx="10" fill="#1f2737"/>
+  <text x="492" y="237" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">DATABASE SYNC</text>
+  <text x="492" y="256" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="13">Automated Registration Log</text>
+
+  <rect x="472" y="286" width="224" height="58" rx="10" fill="#1f2737"/>
+  <text x="492" y="311" fill="#f43f5e" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">EVENT WORKFLOW</text>
+  <text x="492" y="330" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="13">Zero Paperwork Check-In</text>
+</svg>
